@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "ملعبنا",
+    "slug": "malabna",
+    "version": "6.0.0",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0A0E14"
+    },
+    "android": {
+      "package": "com.malabna.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0A0E14"
+      },
+      "permissions": [
+        "android.permission.INTERNET"
+      ]
+    },
+    "ios": {
+      "bundleIdentifier": "com.malabna.app",
+      "supportsTablet": false
+    },
+    "plugins": [
+      "expo-font",
+      "expo-screen-orientation"
+    ]
+  }
+}
